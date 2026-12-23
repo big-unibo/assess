@@ -1,3 +1,14 @@
+## [1.0.208](https://github.com/big-unibo/assess/compare/1.0.207...1.0.208) (2026-12-23)
+
+### Dependency updates
+
+* **deps:** update dependency sqlalchemy to v2.0.58 ([#722](https://github.com/big-unibo/assess/issues/722)) ([5f1906b](https://github.com/big-unibo/assess/commit/5f1906b0b5b1574a0edc8bb3659e8e3621c15267))
+* **deps:** update dependency sqlalchemy to v2.0.59 ([#726](https://github.com/big-unibo/assess/issues/726)) ([ac276ac](https://github.com/big-unibo/assess/commit/ac276ac29f1f65646e3a80b22c01f361fd772131))
+
+### Bug Fixes
+
+* **deps:** update dependency io.ktor:ktor-server-servlet to v3.2.5 ([#727](https://github.com/big-unibo/assess/issues/727)) ([4ff66d8](https://github.com/big-unibo/assess/commit/4ff66d87f8f2bd800b236550fbbcac459bca307a))
+
 ## [1.0.207](https://github.com/big-unibo/assess/compare/1.0.206...1.0.207) (2026-11-17)
 
 ### Dependency updates
